@@ -41,13 +41,13 @@ The dataset contains customer information such as:
 
 ## Features
 
-- ✔ Data Cleaning
-- ✔ Exploratory Data Analysis (EDA)
-- ✔ Data Visualization
-- ✔ Feature Engineering
-- ✔ Model Training
-- ✔ Model Evaluation
-- ✔ Customer Churn Prediction
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Feature Engineering
+- Model Training
+- Model Evaluation
+- Customer Churn Prediction
 
 ---
 
